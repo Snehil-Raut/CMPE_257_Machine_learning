@@ -57,6 +57,9 @@ Full level-wise tables: [`reports/`](reports/)
 
 The proxies only choose the student's **hyperparameters**. The student itself is trained on real sales.
 
+**Dataset:** The full cleaned dataset (6.1M rows, 6,098 product-store series, CA_1 + CA_2, 2013–2016) is too large for GitHub.
+A sample is included in [`processed/ca12_sample.csv`](processed/ca12_sample.csv). The full data can be recreated by running `data_setup.ipynb` and `preprocess.ipynb`.
+
 ---
 
 ## Data and setup
